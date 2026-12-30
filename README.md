@@ -1,5 +1,13 @@
 # Player Behavior State Dynamics
 
+**[Explore the interactive study](https://nonoye206.github.io/powerwash-player-state-dynamics/)** · [Methods](#method) · [Reproduce the analysis](#reproducible-pipeline)
+
+Start with Player 01 at session 15. Three visits last less than five minutes each. At session 18, the player returns for nearly three hours. Explore six selected, anonymized histories and compare them with results from 10,834 players.
+
+**Research contribution.** I reconstructed sessions, identified five behavioral states, and tested how recovery after minimal play relates to subsequent absence. I also examined whether repeated minimal visits predicted lower recovery and checked the findings under alternative weighting and update-window exclusions.
+
+The [standalone exhibit](docs/index.html) runs offline after download. It includes selected session summaries and aggregate results. The examples illustrate different paths and were not sampled to estimate their prevalence.
+
 This repository contains a reproducible analysis pipeline for discovering session-level behavioral states in *PowerWash Simulator: Research Edition* telemetry and testing how those states relate to player disengagement and recovery.
 
 **Main takeaway:** Low engagement is not inherently terminal. The stronger signal is whether players can recover from it, and recoverability progressively declines as minimal-engagement episodes accumulate in recent play history.
