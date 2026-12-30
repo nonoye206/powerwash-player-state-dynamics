@@ -1,16 +1,22 @@
-# Player Behavior State Dynamics
+# PowerWash Simulator | Player recovery after low engagement
 
-**[Explore the interactive study](https://nonoye206.github.io/powerwash-player-state-dynamics/)** · [Methods](#method) · [Reproduce the analysis](#reproducible-pipeline)
+**[▶ Launch interactive demo](https://nonoye206.github.io/powerwash-player-state-dynamics/)**　·　**[Read the four-page report (PDF)](https://nonoye206.github.io/powerwash-player-state-dynamics/player-recovery.pdf)**　·　[Reproduce the analysis](#reproducible-pipeline)
 
 Start with Player 01 at session 15. Three visits last less than five minutes each. At session 18, the player returns for nearly three hours. Explore six selected, anonymized histories and compare them with results from 10,834 players.
 
-**Research contribution.** I reconstructed sessions, identified five behavioral states, and tested how recovery after minimal play relates to subsequent absence. I also examined whether repeated minimal visits predicted lower recovery and checked the findings under alternative weighting and update-window exclusions.
+[![Interactive player journey showing the transition from three minimal visits to active play](figures/interactive-preview.png)](https://nonoye206.github.io/powerwash-player-state-dynamics/)
 
-The [standalone exhibit](docs/index.html) runs offline after download. It includes selected session summaries and aggregate results. The examples illustrate different paths and were not sampled to estimate their prevalence.
+## Research highlights
 
-This repository contains a reproducible analysis pipeline for discovering session-level behavioral states in *PowerWash Simulator: Research Edition* telemetry and testing how those states relate to player disengagement and recovery.
+- **Minimal play was often reversible.** Among 4,652 minimal sessions with a recorded successor, 49.51% led directly to active play or resumption.
+- **The next visit mattered.** After recovery, 15.65% of eligible sessions had no further visit within 30 days, compared with 43.73% after another minimal visit.
+- **Recent history mattered too.** As the share of minimal sessions in the previous five visits rose from zero to 100%, estimated 30-day recovery declined from 43.6% to 3.0%. This is an adjusted association.
 
-**Main takeaway:** Low engagement is not inherently terminal. The stronger signal is whether players can recover from it, and recoverability progressively declines as minimal-engagement episodes accumulate in recent play history.
+## My contribution
+
+I reconstructed 105,818 sessions from *PowerWash Simulator: Research Edition* telemetry, compared candidate clustering models and built a transition network. I separated recovery on the next visit from subsequent absence, then tested how recent play history related to recovery using a nonlinear model. I also examined update effects, player weighting and matched active controls. The matched comparison challenged one hypothesis. A narrowing range of play states also appeared among active players.
+
+The [standalone exhibit](docs/index.html) runs offline after download. The six selected histories illustrate contrasting paths. Population estimates come from the full eligible samples.
 
 ## Research Question
 
